@@ -4,7 +4,7 @@ use digital_asset_types::dao::{asset, asset_creators};
 use sea_orm::{DatabaseTransaction, Set, Unchanged};
 
 use crate::program_transformers::bubblegum::{update_asset, update_creator};
-use crate::program_transformers::common::save_changelog_event;
+use crate::tasks::common::save_changelog_event;
 use crate::IngesterError;
 
 pub async fn process<'c>(
